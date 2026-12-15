@@ -1,0 +1,22 @@
+model,check average miss (%),test average miss (%),test right group (%),chosen
+Same as today (baseline),16.75,18.63,20.25,No
+Same month last year,21.94,28.66,31.05,No
+Trend: last 12 months pace repeated,19.47,34.46,46.56,No
+Linear Regression,17.28,17.51,49.06,No
+Lasso,16.91,17.42,49.66,No
+Random Forest,15.82,18.82,56.21,No
+Gradient Boosting,16.09,19.88,53.6,No
+"Gradient Boosting, median loss",15.96,19.71,54.84,No
+"Gradient Boosting, median loss, recent years count more",16.19,19.01,56.41,No
+XGBoost,15.91,19.04,56.48,No
+LightGBM,16.21,19.08,55.68,No
+"Stacked: gradient boosting + XGBoost, linear combiner",14.92,19.05,57.06,No
+"Half Linear Regression, half same as today",15.45,17.25,43.49,No
+"Half Lasso, half same as today",15.33,17.28,42.97,No
+"Half Random Forest, half same as today",15.11,17.37,48.38,No
+"Half Gradient Boosting, half same as today",15.04,17.75,48.64,No
+"Half Gradient Boosting, median loss, half same as today",15.15,17.76,47.46,No
+"Half Gradient Boosting, median loss, recent years count more, half same as today",15.23,17.33,51.06,No
+"Half XGBoost, half same as today",14.94,17.3,52.29,Yes
+"Half LightGBM, half same as today",15.03,17.32,49.85,No
+"Half Stacked: gradient boosting + XGBoost, linear combiner, half same as today",15.06,17.63,51.38,No

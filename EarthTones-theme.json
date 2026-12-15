@@ -1,0 +1,269 @@
+{
+ "name": "Harvest Green",
+ "dataColors": [
+  "#1E4D36",
+  "#E0A526",
+  "#C8512F",
+  "#4F8F3A",
+  "#7A5233",
+  "#2F7F79",
+  "#C9B27C",
+  "#8E9A4B",
+  "#D98B5F",
+  "#4B6F8C",
+  "#7C8F5A",
+  "#A8472B"
+ ],
+ "foreground": "#1F2A22",
+ "foregroundNeutralSecondary": "#5E6B60",
+ "foregroundNeutralTertiary": "#E3DCC6",
+ "background": "#FFFFFF",
+ "backgroundLight": "#E3DCC6",
+ "backgroundNeutral": "#E3DCC6",
+ "backgroundDark": "#F3E7C3",
+ "tableAccent": "#1E4D36",
+ "shapeStroke": "#E3DCC6",
+ "disabledText": "#B7B7A4",
+ "good": "#3E8E41",
+ "neutral": "#E0A526",
+ "bad": "#C8512F",
+ "maximum": "#C8512F",
+ "center": "#F3E7C3",
+ "minimum": "#FFF4D6",
+ "null": "#B7B7A4",
+ "hyperlink": "#2F6B4A",
+ "visitedHyperlink": "#7A5233",
+ "textClasses": {
+  "callout": {
+   "fontSize": 36,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#1F2A22"
+  },
+  "title": {
+   "fontSize": 16,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#1F2A22"
+  },
+  "header": {
+   "fontSize": 14,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#1F2A22"
+  },
+  "label": {
+   "fontSize": 13,
+   "fontFace": "Segoe UI",
+   "color": "#5E6B60"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#E3DCC6"
+       }
+      },
+      "radius": 10
+     }
+    ],
+    "title": [
+     {
+      "show": true,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      },
+      "fontSize": 16,
+      "fontFamily": "Segoe UI Semibold",
+      "alignment": "left"
+     }
+    ],
+    "categoryAxis": [
+     {
+      "gridlineColor": {
+       "solid": {
+        "color": "#E3DCC6"
+       }
+      },
+      "labelColor": {
+       "solid": {
+        "color": "#5E6B60"
+       }
+      },
+      "fontSize": 13
+     }
+    ],
+    "valueAxis": [
+     {
+      "gridlineColor": {
+       "solid": {
+        "color": "#E3DCC6"
+       }
+      },
+      "labelColor": {
+       "solid": {
+        "color": "#5E6B60"
+       }
+      },
+      "fontSize": 13
+     }
+    ],
+    "legend": [
+     {
+      "fontSize": 13,
+      "labelColor": {
+       "solid": {
+        "color": "#5E6B60"
+       }
+      }
+     }
+    ],
+    "labels": [
+     {
+      "fontSize": 12,
+      "color": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "shape": {
+   "*": {
+    "background": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ]
+   }
+  },
+  "pageNavigator": {
+   "*": {
+    "background": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#F4EFE1"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "pivotTable": {
+   "*": {
+    "columnHeaders": [
+     {
+      "fontSize": 13,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": "#F3E7C3"
+       }
+      }
+     }
+    ],
+    "values": [
+     {
+      "fontSize": 13,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      }
+     }
+    ],
+    "rowHeaders": [
+     {
+      "fontSize": 13,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "tableEx": {
+   "*": {
+    "columnHeaders": [
+     {
+      "fontSize": 13,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": "#F3E7C3"
+       }
+      }
+     }
+    ],
+    "values": [
+     {
+      "fontSize": 13,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      }
+     }
+    ],
+    "rowHeaders": [
+     {
+      "fontSize": 13,
+      "fontColor": {
+       "solid": {
+        "color": "#1F2A22"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}
